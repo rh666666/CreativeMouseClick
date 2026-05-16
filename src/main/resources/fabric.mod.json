@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "creativemouseclick",
+	"version": "${version}",
+	"name": "CreativeMouseClick",
+	"description": "让你在生存模式下享受创造模式中键的便携能力！",
+	"authors": [
+		"adoleiiiiii"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/creativemouseclick/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.adoleiiiiii.cmc.CreativeMouseClick"
+		],
+		"client": [
+			"com.adoleiiiiii.cmc.client.CreativeMouseClickClient"
+		]
+	},
+	"mixins": [
+		"creativemouseclick.mixins.json",
+		{
+			"config": "creativemouseclick.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.14.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

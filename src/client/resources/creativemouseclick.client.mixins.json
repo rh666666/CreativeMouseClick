@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.adoleiiiiii.cmc.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ExampleClientMixin",
+    "HandledScreenMixin",
+    "MinecraftClientPickBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}
